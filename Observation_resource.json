@@ -1,0 +1,26 @@
+{
+  "resourceType": "Observation",
+  "id": "example-observation",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "15074-8",
+        "display": "Glucose [Moles/volume] in Blood"
+      }
+    ],
+    "text": "Fasting Blood Glucose"
+  },
+  "subject": {
+    "reference": "Patient/example-patient",
+    "display": "Donald Taco"
+  },
+  "effectiveDateTime": "2024-07-15",
+  "valueQuantity": {
+    "value": 110,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  }
+}

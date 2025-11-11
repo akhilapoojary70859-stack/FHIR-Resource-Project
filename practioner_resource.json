@@ -1,0 +1,19 @@
+{
+  "resourceType": "Practitioner",
+  "id": "example-practitioner",
+  "name": [
+    {
+      "use": "official",
+      "family": "Reed",
+      "given": ["Evelyn"]
+    }
+  ],
+  "telecom": [
+    {
+      "system": "email",
+      "value": "e.reed@clinic.example.com",
+      "use": "work"
+    }
+  ],
+  "gender": "female"
+}
